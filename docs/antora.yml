@@ -1,0 +1,6 @@
+name: kubelet-serving-cert-approver
+title: Kubelet Serving TLS Certificate Signing Request Approver
+version: master
+start_page: ROOT:index.adoc
+nav:
+  - modules/ROOT/partials/nav.adoc

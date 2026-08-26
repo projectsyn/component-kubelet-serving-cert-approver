@@ -1,0 +1,5 @@
+= Kubelet Serving TLS Certificate Signing Request Approver
+
+kubelet-serving-cert-approver is a Commodore component to manage Kubelet Serving TLS Certificate Signing Request Approver.
+
+See the xref:references/parameters.adoc[parameters] reference for further details.

@@ -1,0 +1,5 @@
+parameters:
+  kubelet_serving_cert_approver:
+    =_metadata:
+      multi_tenant: true
+    namespace: syn-kubelet-serving-cert-approver

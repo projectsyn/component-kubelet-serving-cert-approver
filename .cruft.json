@@ -1,0 +1,32 @@
+{
+  "template": "https://github.com/projectsyn/commodore-component-template.git",
+  "commit": "81efc49d66984b18dba6fee48b8fc213c69e9a55",
+  "checkout": "main",
+  "context": {
+    "cookiecutter": {
+      "name": "Kubelet Serving TLS Certificate Signing Request Approver",
+      "slug": "kubelet-serving-cert-approver",
+      "parameter_key": "kubelet_serving_cert_approver",
+      "test_cases": "defaults extra-config",
+      "add_lib": "n",
+      "add_pp": "n",
+      "add_golden": "y",
+      "add_matrix": "y",
+      "add_go_unit": "n",
+      "automerge_patch": "y",
+      "automerge_patch_v0": "n",
+      "automerge_patch_regexp_blocklist": "",
+      "automerge_patch_v0_regexp_allowlist": "",
+      "automerge_minor_regexp_allowlist": "",
+      "auto_release": "y",
+      "copyright_holder": "VSHN AG <info@vshn.ch>",
+      "copyright_year": "2026",
+      "github_owner": "projectsyn",
+      "github_name": "component-kubelet-serving-cert-approver",
+      "github_url": "https://github.com/projectsyn/component-kubelet-serving-cert-approver",
+      "_template": "https://github.com/projectsyn/commodore-component-template.git",
+      "_commit": "81efc49d66984b18dba6fee48b8fc213c69e9a55"
+    }
+  },
+  "directory": null
+}
