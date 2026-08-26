@@ -3,3 +3,14 @@ parameters:
     =_metadata:
       multi_tenant: true
     namespace: syn-kubelet-serving-cert-approver
+    namespaceLabels: {}
+
+    manifestVersion: ${kubelet_serving_cert_approver:images:cert_approver:tag}
+    kustomizeInput:
+      namespace: ${kubelet_serving_cert_approver:namespace}
+
+    images:
+      cert_approver:
+        registry: ghcr.io
+        repository: alex1989hu/kubelet-serving-cert-approver
+        tag: v0.11.1
