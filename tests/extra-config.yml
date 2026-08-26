@@ -1,3 +1,29 @@
-# Overwrite parameters here
+parameters:
+  kubelet_serving_cert_approver:
+    namespaceLabels:
+      my-label: my-value
 
-# parameters: {...}
+    kustomizeInput:
+      patches:
+        - target:
+            group: apps
+            version: v1
+            kind: Deployment
+            name: kubelet-serving-cert-approver
+          patch: |
+            apiVersion: apps/v1
+            kind: Deployment
+            metadata:
+              name: kubelet-serving-cert-approver
+            spec:
+              template:
+                spec:
+                  containers:
+                    - name: cert-approver
+                      resources:
+                        limits:
+                          cpu: 500m
+                          memory: 128Mi
+                        requests:
+                          cpu: 50m
+                          memory: 64Mi
